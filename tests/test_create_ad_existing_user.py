@@ -8,8 +8,8 @@ from locators import (AuthLoginLocators,
                       CreateAdFormLocators,
                       MyListingsLocators
                       )
-from data import (email_exist_user_2,
-                  password_exist_user_2,
+from data import (email_exist_user_1,
+                  password_exist_user_1,
                   name_product_1,
                   description_product_1,
                   price_product_1
@@ -24,8 +24,8 @@ class TestCreateAdExistUser:
         WebDriverWait(driver, 5).until(
             expected_conditions.visibility_of_element_located(LoginUserLocators.LOGIN_EMAIL_USER))
         # Заполнить поля «Email», «Пароль», «Повторите пароль» формы входа
-        driver.find_element(*LoginUserLocators.LOGIN_EMAIL_USER).send_keys(email_exist_user_2)
-        driver.find_element(*LoginUserLocators.LOGIN_PASSWORD_USER).send_keys(password_exist_user_2)
+        driver.find_element(*LoginUserLocators.LOGIN_EMAIL_USER).send_keys(email_exist_user_1)
+        driver.find_element(*LoginUserLocators.LOGIN_PASSWORD_USER).send_keys(password_exist_user_1)
         # Нажать на кнопку «Войти»
         driver.find_element(*LoginUserLocators.LOGIN_BUTTON).click()
         # Дождаться появления аватара пользователя на главной странице
