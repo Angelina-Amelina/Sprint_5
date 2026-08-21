@@ -17,7 +17,7 @@ from data import (email_exist_user_1,
 from urls import URL_PROFILE, URL_MAIN_PAGE
 
 # Создание объявления авторизованным пользователем
-class TestCreateAdExistUser:
+class TestCreateAd:
     def test_create_ad_existing_user(self, driver):
         # Нажать на кнопку «Вход и регистрация»
         driver.find_element(*AuthLoginLocators.LOGIN_REGISTER_BUTTON).click()
